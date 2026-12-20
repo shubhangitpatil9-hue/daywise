@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shubhangitpatil9-hue.github.io/daywise/sitemap.xml
